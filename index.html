@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Candles | NS Candles</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="NS Candles" class="logo-img">
+                    <span class="logo-text">NS Candles</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#bestsellers">Bestsellers</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="occasions.html">Occasions</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="nav-cart">
+                        <button class="cart-btn" id="cart-btn">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count" id="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">New Collection</div>
+                        <h1>Transform Your Space with <span class="highlight">Premium Candles</span></h1>
+                        <p>Discover our handcrafted collection of luxury scented candles. Each candle is made with premium soy wax and carefully selected fragrances to create the perfect ambiance for your home.</p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <strong>25+</strong>
+                                <span>Unique Fragrances</span>
+                            </div>
+                            <div class="stat">
+                                <strong>50+</strong>
+                                <span>Hours Burn Time</span>
+                            </div>
+                            <div class="stat">
+                                <strong>100%</strong>
+                                <span>Natural Soy Wax</span>
+                            </div>
+                        </div>
+                        <div class="hero-actions">
+                            <a href="shop.html" class="cta-btn primary">Shop Collection</a>
+                            <a href="#bestsellers" class="cta-btn secondary">View Bestsellers</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-candles-showcase">
+                            <div class="featured-candle main">
+                                <img src="images/candles/rose bouquet.png" alt="Rose Bouquet Candle">
+                                <div class="candle-info">
+                                    <h3>Rose Bouquet</h3>
+                                    <p>₹249</p>
+                                </div>
+                            </div>
+                            <div class="featured-candle secondary">
+                                <img src="images/candles/lavender blossom.png" alt="Lavender Blossom Candle">
+                            </div>
+                            <div class="featured-candle tertiary">
+                                <img src="images/candles/jasmine dream.png" alt="Jasmine Dream Candle">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Promotional Banner -->
+            <div class="promo-banner">
+                <div class="container">
+                    <div class="promo-content">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Free shipping on orders over ₹999</span>
+                    </div>
+                    <div class="promo-content">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30-day return policy</span>
+                    </div>
+                    <div class="promo-content">
+                        <i class="fas fa-award"></i>
+                        <span>Premium quality guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bestsellers Section -->
+        <section id="bestsellers" class="bestsellers-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Customer Favorites</h2>
+                    <p>Our most loved scents that customers can't get enough of</p>
+                </div>
+                <div class="bestsellers-grid">
+                    <div class="bestseller-card featured">
+                        <div class="bestseller-badge">Best Seller</div>
+                        <div class="candle-image">
+                            <img src="images/candles/lavender blossom.png" alt="Lavender Blossom">
+                        </div>
+                        <div class="bestseller-info">
+                            <h4>Lavender Blossom</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(2.1k reviews)</span>
+                            </div>
+                            <p>French lavender with calming notes</p>
+                            <div class="price">₹249</div>
+                            <button class="add-to-cart-btn" data-name="Lavender Blossom" data-price="249" data-image="images/candles/lavender blossom.png">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">Popular</div>
+                        <div class="candle-image">
+                            <img src="images/candles/rose bouquet.png" alt="Rose Bouquet">
+                        </div>
+                        <div class="bestseller-info">
+                            <h4>Rose Bouquet</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(1.8k reviews)</span>
+                            </div>
+                            <p>Fresh rose with floral notes</p>
+                            <div class="price">₹249</div>
+                            <button class="add-to-cart-btn" data-name="Rose Bouquet" data-price="249" data-image="images/candles/rose bouquet.png">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">Trending</div>
+                        <div class="candle-image">
+                            <img src="images/candles/orchid essence.png" alt="Orchid Essence">
+                        </div>
+                        <div class="bestseller-info">
+                            <h4>Orchid Essence</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(1.5k reviews)</span>
+                            </div>
+                            <p>Exotic orchid with mysterious notes</p>
+                            <div class="price">₹289</div>
+                            <button class="add-to-cart-btn" data-name="Orchid Essence" data-price="289" data-image="images/candles/orchid essence.png">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Occasions Section -->
+        <section class="occasions-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Festival Special Collection</h2>
+                    <p>Celebrate Indian festivals with our specially crafted themed candles</p>
+                </div>
+                <div class="occasions-grid">
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Diwali/Saffron Radiance.jpg" alt="Diwali Candle" onerror="this.src='images/candles/rose bouquet.png'">
+                        </div>
+                        <h3>Diwali</h3>
+                        <p>Illuminate your home with specially crafted Diwali candles in gold and saffron</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Ganpati/Floral Ganesh.jpg" alt="Ganpati Candle" onerror="this.src='images/candles/jasmine dream.png'">
+                        </div>
+                        <h3>Ganesh Chaturthi</h3>
+                        <p>Welcome Lord Ganesha with warm-toned candles in rose, saffron, and ivory</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Holi/Color Rush.jpg" alt="Holi Candle" onerror="this.src='images/candles/sunflower glow.png'">
+                        </div>
+                        <h3>Holi</h3>
+                        <p>Celebrate the festival of colors with vibrant multicolored candles</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Navratri/Durga Bloom.jpg" alt="Navratri Candle" onerror="this.src='images/candles/violet mist.png'">
+                        </div>
+                        <h3>Navratri</h3>
+                        <p>Dance to the rhythm of devotion with bold festive candles in violet and magenta</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Rakshabandhan/Sacred Knot.jpg" alt="Raksha Bandhan Candle" onerror="this.src='images/candles/lilac whisper.png'">
+                        </div>
+                        <h3>Raksha Bandhan</h3>
+                        <p>Strengthen sibling bonds with soft, affectionate candles in blush pink and ivory</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-image">
+                            <img src="images/festival/Makarsankranti/Sesame Glow.jpg" alt="Makar Sankranti Candle" onerror="this.src='images/candles/morning glory.png'">
+                        </div>
+                        <h3>Makar Sankranti</h3>
+                        <p>Welcome the harvest season with candles in mustard yellow and deep orange</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What Our Customers Say</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The quality exceeded my expectations! The photo came out perfectly and the candle smells amazing. Perfect gift for my mom's birthday."</p>
+                        <div class="customer">
+                            <strong>Abhishek M.</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Used this for my wedding favors. The ordering process was so easy and they arrived exactly as promised. Guests loved them!"</p>
+                        <div class="customer">
+                            <strong>Priyanka L.</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Fast shipping and beautiful results. The personalization looks professional and the candle burns evenly. Will definitely order again!"</p>
+                        <div class="customer">
+                            <strong>Madhavi R.</strong>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-shopping-bag"></i> Shopping Cart</h2>
+                <button class="close-btn" id="close-cart">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <div class="total-row">
+                        <span>Subtotal:</span>
+                        <span>₹<span id="cart-subtotal">0</span></span>
+                    </div>
+                    <div class="total-row">
+                        <span>Shipping:</span>
+                        <span>₹<span id="cart-shipping">149</span></span>
+                    </div>
+                    <div class="total-row final-total">
+                        <span>Total:</span>
+                        <span>₹<span id="cart-total">149</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="continue-shopping">Continue Shopping</button>
+                <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NS Candles</h3>
+                    <p>Creating premium candles that bring warmth and ambiance to your home.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html#ourstory">Our Story</a></li>
+                        <li><a href="#">Quality Promise</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Email: hello@nscandles.com</p>
+                    <p>Phone: 1-800-CANDLES</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter email for updates">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NS Candles. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
